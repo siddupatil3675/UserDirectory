@@ -6,11 +6,7 @@ from a REST API, with a detail screen for each user.
 
 ## 🎥 App Demo
 
-[Watch Demo]([https://youtube.com/your-video-link](https://github.com/user-attachments/assets/6e063ed5-8458-4221-9e7f-1f28126ca764))
-
-
-
-
+https://github.com/user-attachments/assets/6e063ed5-8458-4221-9e7f-1f28126ca764
 
 ---
 
